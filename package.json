@@ -1,0 +1,19 @@
+{
+  "name": "create-varun-react-app",
+  "version": "1.0.0",
+  "description": "Create a new React app using Varun's custom template",
+  "bin": {
+    "create-varun-react-app": "./bin/create-varun-react-app.js"
+  },
+  "keywords": [
+    "create",
+    "react",
+    "template"
+  ],
+  "author": "Varun Kangotra",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "rimraf": "^6.0.1"
+  }
+}
